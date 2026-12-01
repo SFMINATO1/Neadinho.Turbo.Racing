@@ -1,0 +1,21 @@
+{
+ "name": "Neadinho Turbo Racing",
+ "short_name": "Neadinho Racing",
+ "start_url": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#02040f",
+ "theme_color": "#06123f",
+ "icons": [
+  {
+   "src": "assets/icon192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
